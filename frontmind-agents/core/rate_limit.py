@@ -1,5 +1,5 @@
 """
-core/rate_limit.py — Rate limiting en memoria para FrontMind AI.
+core/rate_limit.py — Rate limiting en memoria para FrontMind.
 
 - Ventana deslizante por clave (usuario autenticado o IP).
 - Bloqueo progresivo: cada vez que una clave excede su límite, el bloqueo

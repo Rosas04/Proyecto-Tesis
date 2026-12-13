@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════════
--- FrontMind AI — Tablas base (ejecutar ANTES de 20261010000000_rls_e_indices.sql)
+-- FrontMind — Tablas base (ejecutar ANTES de 20261010000000_rls_e_indices.sql)
 -- Supabase: SQL Editor → pegar y ejecutar. Es idempotente.
 -- ════════════════════════════════════════════════════════════════════════
 

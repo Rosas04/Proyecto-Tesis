@@ -1,8 +1,8 @@
-# Experimento del artículo: fidelidad de captura del DOM de FrontMind AI
+# Experimento del artículo: fidelidad de captura del DOM de FrontMind
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Rosas04/Proyecto-Tesis/blob/main/experimento-articulo/FrontMind_DOM_fidelity.ipynb)
 
-Evidencia reproducible del artículo *Structural fidelity of rendered Document Object Model capture: An empirical evaluation of the FrontMind AI capture agent on 15 web systems* (Universidad Privada Antenor Orrego).
+Evidencia reproducible del artículo *Structural fidelity of rendered Document Object Model capture: An empirical evaluation of the FrontMind capture agent on 15 web systems* (Universidad Privada Antenor Orrego).
 
 ## Cómo ejecutarlo
 
@@ -30,7 +30,7 @@ Evidencia reproducible del artículo *Structural fidelity of rendered Document O
 | `data/protocol_A11_A15_24nov2026.json` | Equivalencia agente del framework vs. procedimiento y correspondencia estructural, por ruta |
 | `data/runs_A14_A15_23nov2026.json` | Registros originales de A14–A15 usados en el artículo |
 
-A01–A10 se midieron dentro del framework FrontMind AI (registros de ejecución); sus conteos se reportan tal como se
+A01–A10 se midieron dentro del framework FrontMind (registros de ejecución); sus conteos se reportan tal como se
 registraron. No se incluyen credenciales ni datos personales de los sistemas evaluados.
 
 ## Parámetros fijos de la medición

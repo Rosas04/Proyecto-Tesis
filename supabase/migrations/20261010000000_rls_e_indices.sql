@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════════
--- FrontMind AI — Row Level Security, privilegios e índices
+-- FrontMind — Row Level Security, privilegios e índices
 -- Aplicar en Supabase: SQL Editor → pegar y ejecutar (o `supabase db push`).
 -- Es idempotente: puede ejecutarse más de una vez.
 --

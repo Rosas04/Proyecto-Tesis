@@ -1,4 +1,4 @@
-# FrontMind AI — Frontend
+# FrontMind — Frontend
 
 Aplicación de página única (SPA) en **React 19 + Vite**. Autenticación e historial con
 **Supabase**; el análisis se delega al backend (`../frontmind-agents`).

@@ -72,10 +72,10 @@ export default function Sidebar() {
   return (
     <aside className="sidebar">
       <div className="sidebar-brand">
-        <picture><source srcSet={logoImgWebp} type="image/webp" /><img src={logoImgPng} alt="FrontMind AI" className="brand-icon"  /></picture>
+        <picture><source srcSet={logoImgWebp} type="image/webp" /><img src={logoImgPng} alt="FrontMind" className="brand-icon"  /></picture>
 
         <div>
-          <p className="sidebar-title">FrontMind AI</p>
+          <p className="sidebar-title">FrontMind</p>
           <p>Framework agéntico</p>
         </div>
       </div>

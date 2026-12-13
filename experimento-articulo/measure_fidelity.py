@@ -1,4 +1,4 @@
-"""DOM capture fidelity of FrontMind AI (measurement procedure of the article).
+"""DOM capture fidelity of FrontMind (measurement procedure of the article).
 
 Original nodes = document.querySelectorAll('*').length on the rendered page, as in
                  collect_dom_metrics of the capture agent.

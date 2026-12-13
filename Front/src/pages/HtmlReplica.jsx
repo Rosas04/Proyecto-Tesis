@@ -86,7 +86,7 @@ export default function HtmlReplica() {
 
       const sourceUrl = iface
         ? iface.file_name
-        : captureData?.url || inputUrl || "Interfaz evaluada por FrontMind AI";
+        : captureData?.url || inputUrl || "Interfaz evaluada por FrontMind";
 
       const cssCache = captureData?.css_cache || null;
       const cssomStyles = iface
@@ -143,7 +143,7 @@ export default function HtmlReplica() {
       setLoading(true);
       const sourceUrl = iface
         ? iface.file_name
-        : captureResult?.url || inputUrl || "Interfaz evaluada por FrontMind AI";
+        : captureResult?.url || inputUrl || "Interfaz evaluada por FrontMind";
 
       const cssCache = captureResult?.css_cache || null;
       const cssomStyles = iface

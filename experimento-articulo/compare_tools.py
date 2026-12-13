@@ -4,7 +4,7 @@ For every route and tool:
   native  = document.querySelectorAll('*').length in the tool's own DOM after loading the page
   replica = the same count on the replica that HtmlReplicationAgent builds from the tool's HTML,
             always rendered in Playwright/Chromium exactly as in measure_fidelity.py
-The reference is the rendered DOM obtained by Playwright/Chromium (the capture agent of FrontMind AI),
+The reference is the rendered DOM obtained by Playwright/Chromium (the capture agent of FrontMind),
 so fidelity_tool = replica_tool / native_playwright x 100.
 
 Tools: Playwright 1.60 (reference), Selenium WebDriver (Chromium; idle-equivalent wait and default load-event wait), Puppeteer-core (Chromium),

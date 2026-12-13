@@ -1,5 +1,5 @@
 """
-core/security.py — Módulo central de seguridad de FrontMind AI.
+core/security.py — Módulo central de seguridad de FrontMind.
 
 Responsabilidades:
   1. verify_api_key   — Dependencia FastAPI para proteger endpoints (falla cerrado).

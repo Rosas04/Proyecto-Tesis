@@ -519,7 +519,7 @@ export default function ReportView({
 
           <footer className="rv-footer">
             <p>
-              Informe {reportCode} generado automáticamente por FrontMind AI. Los puntajes provienen de métricas
+              Informe {reportCode} generado automáticamente por FrontMind. Los puntajes provienen de métricas
               automatizadas y deben complementarse con revisión experta en los criterios no automatizables.
             </p>
             <div className="rv-footer-actions">

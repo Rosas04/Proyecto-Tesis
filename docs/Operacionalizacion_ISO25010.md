@@ -1,4 +1,4 @@
-# Operacionalización de ISO/IEC 25010 en FrontMind AI
+# Operacionalización de ISO/IEC 25010 en FrontMind
 
 Documento generado a partir de `frontmind-agents/services/iso_framework.py` (fuente única de verdad).
 

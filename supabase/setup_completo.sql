@@ -1,5 +1,5 @@
 -- ════════════════════════════════════════════════════════════════════════
--- FrontMind AI — Tablas base (ejecutar ANTES de 20261010000000_rls_e_indices.sql)
+-- FrontMind — Tablas base (ejecutar ANTES de 20261010000000_rls_e_indices.sql)
 -- Supabase: SQL Editor → pegar y ejecutar. Es idempotente.
 -- ════════════════════════════════════════════════════════════════════════
 
@@ -33,7 +33,7 @@ create table if not exists public.analysis_findings (
   created_at      timestamptz not null default now()
 );
 -- ════════════════════════════════════════════════════════════════════════
--- FrontMind AI — Row Level Security, privilegios e índices
+-- FrontMind — Row Level Security, privilegios e índices
 -- Aplicar en Supabase: SQL Editor → pegar y ejecutar (o `supabase db push`).
 -- Es idempotente: puede ejecutarse más de una vez.
 --
