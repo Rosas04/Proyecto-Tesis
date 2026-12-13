@@ -10,7 +10,7 @@ app_port: 7860
 
 <!-- El bloque anterior es la configuración del Space de Hugging Face: no eliminarlo. -->
 
-# FrontMind AI — Backend
+# FrontMind — Backend
 
 API en **FastAPI** que orquesta los agentes de auditoría. Usa **Playwright** (Chromium) para
 navegar, autenticarse y capturar interfaces. Se despliega como contenedor Docker.

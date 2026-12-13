@@ -136,7 +136,7 @@ export default function Register() {
   return (
     <AuthLayout
       title="Crear cuenta"
-      subtitle="Regístrate para empezar a evaluar y mejorar tu frontend con IA."
+      subtitle="Regístrate para empezar a evaluar y mejorar tu frontend con automatización."
     >
       <form className="split-form" onSubmit={handleRegister}>
         <label htmlFor="reg-email">Correo electrónico</label>

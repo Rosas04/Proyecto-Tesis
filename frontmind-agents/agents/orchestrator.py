@@ -18,7 +18,7 @@ def ejecutar_flujo_completo(task_id: str, url_login: str, url_dashboard: str, us
     tools = [autenticar_sistema, rastrear_interfaces_visualmente, capturar_interfaz]
 
     prompt = ChatPromptTemplate.from_messages([
-        ("system", """Eres el Orquestador Principal de FrontMind AI. 
+        ("system", """Eres el Orquestador Principal de FrontMind. 
         Tu objetivo es documentar visualmente una aplicación privada. Sigue ESTRICTAMENTE este orden:
         
         1. Llama a 'autenticar_sistema' con las credenciales provistas para generar el estado de sesión.

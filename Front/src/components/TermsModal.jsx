@@ -26,7 +26,7 @@ export default function TermsModal({ onClose, onAccept }) {
         <div className="terms-body">
           <h3>1. Datos que se procesan</h3>
           <p>
-            Al utilizar FrontMind AI, usted registra su correo electrónico y
+            Al utilizar FrontMind, usted registra su correo electrónico y
             proporciona información para el análisis: capturas de pantalla,
             código HTML/CSS, URL evaluadas y los resultados y reportes generados.
           </p>

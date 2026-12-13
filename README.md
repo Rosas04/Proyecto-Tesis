@@ -1,4 +1,4 @@
-# FrontMind AI
+# FrontMind
 
 Framework agéntico para la **auditoría de calidad de aplicaciones frontend** según la norma
 **ISO/IEC 25010**. A partir de una URL (pública o con inicio de sesión) o de un proyecto en ZIP,

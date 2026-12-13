@@ -1,6 +1,6 @@
 """Protocol equivalence and structural correspondence on A11-A15.
 
-1. Framework capture: runs the capture worker of FrontMind AI itself
+1. Framework capture: runs the capture worker of FrontMind itself
    (frontmind-agents/services/screenshot_worker_impl.take_screenshots: its own route discovery,
    waits, container wait, tracker blocking, scroll and three viewports) from the start URL of each
    system, and records for every captured route the element count it reports (dom_metrics.total_nodes)

@@ -46,7 +46,7 @@ export default function ForgotPassword() {
     <main className="auth-page">
       <section className="auth-card">
         <div className="auth-brand">
-          <picture><source srcSet={logoImgWebp} type="image/webp" /><img src={logoImgPng} alt="FrontMind AI" className="auth-logo"  /></picture>
+          <picture><source srcSet={logoImgWebp} type="image/webp" /><img src={logoImgPng} alt="FrontMind" className="auth-logo"  /></picture>
           <h1>Recuperar Contraseña</h1>
           <p>Te enviaremos un enlace para restablecerla</p>
         </div>

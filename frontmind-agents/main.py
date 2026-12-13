@@ -1,5 +1,5 @@
 """
-FrontMind AI Agents API — main.py
+FrontMind Agents API — main.py
 
 Controles de seguridad:
   - CORS restringido a ALLOWED_ORIGINS (env var).
@@ -163,7 +163,7 @@ async def lifespan(_app: FastAPI):
 _docs_enabled = os.environ.get("DOCS_ENABLED", "true" if is_dev_mode() else "false").lower() == "true"
 
 app = FastAPI(
-    title="FrontMind AI Agents API",
+    title="FrontMind Agents API",
     description=(
         "API para la evaluación técnica automatizada de interfaces frontend "
         "bajo ISO/IEC 25010."
@@ -257,7 +257,7 @@ def _protected(scope: str, limit: int) -> list:
 _STATUS_PAGE = """<!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FrontMind AI API</title>
+<title>FrontMind API</title>
 <style>
 body{margin:0;min-height:100vh;display:grid;place-items:center;
 font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f8fafc;color:#0f172a}
@@ -266,7 +266,7 @@ main{max-width:480px;padding:32px;text-align:center}
 h1{font-size:1.6rem;margin:0 0 8px}p{color:#475569;line-height:1.5}
 a{color:#2563eb}code{background:#e2e8f0;padding:2px 6px;border-radius:4px}
 </style></head><body><main>
-<h1>FrontMind AI &middot; API</h1>
+<h1>FrontMind &middot; API</h1>
 <p><span class="dot"></span>Servicio en funcionamiento &middot; versi&oacute;n <code>{version}</code></p>
 <p>Este Space aloja el backend de FrontMind. Para usar la aplicaci&oacute;n entra en
 <a href="https://frontmind-frontend.onrender.com" target="_blank" rel="noopener">frontmind-frontend.onrender.com</a>.</p>
@@ -278,7 +278,7 @@ def home(request: Request):
     if "text/html" in request.headers.get("accept", ""):
         return HTMLResponse(_STATUS_PAGE.replace("{version}", app.version))
     return {
-        "message": "FrontMind AI Agents API funcionando",
+        "message": "FrontMind Agents API funcionando",
         "status": "ok",
         "version": app.version,
     }
