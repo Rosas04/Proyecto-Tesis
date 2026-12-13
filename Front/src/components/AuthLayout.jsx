@@ -17,7 +17,7 @@ export default function AuthLayout({ title, subtitle, children }) {
               <source srcSet={logoImgWebp} type="image/webp" />
               <img src={logoImgPng} alt="FrontMind" className="split-logo" />
             </picture>
-            <span>FrontMind <b>AI</b></span>
+            <span>FrontMind</span>
           </div>
 
           <h1>{title}</h1>

@@ -62,7 +62,7 @@ export default function Login() {
   return (
     <AuthLayout
       title="Bienvenido de nuevo"
-      subtitle="Inicia sesión para continuar mejorando tu frontend con el poder de la IA."
+      subtitle="Inicia sesión para continuar mejorando tu frontend con el poder de la automatización."
     >
       <form className="split-form" onSubmit={handleLogin}>
         <label htmlFor="login-email">Correo electrónico</label>
