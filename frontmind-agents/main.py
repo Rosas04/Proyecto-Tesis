@@ -40,6 +40,7 @@ from agents.report_agent import ReportAgent
 from core.rate_limit import capture_slot, client_ip, check_rate_limit, rate_limit
 from core.security import get_current_user, is_dev_mode, verify_api_key
 from services.history_service import add_entry, load_history
+from services.energy_service import measure_energy
 from services.progress_service import JOB_ID_PATTERN, read_progress
 from services.screenshot_service import take_screenshots_for_multiple_htmls
 from services.zip_service import extract_zip_project
@@ -371,7 +372,8 @@ def evaluate_iso(request: IsoRequest):
     try:
         agent = ISOEvaluationAgent()
         runtime = request.runtime_metrics.model_dump(exclude_none=True) if request.runtime_metrics else None
-        return agent.run(request.html, runtime_metrics=runtime or None, characteristics=request.characteristics)
+        with measure_energy("evaluate-iso"):
+            return agent.run(request.html, runtime_metrics=runtime or None, characteristics=request.characteristics)
     except Exception:
         logger.exception("Error en /evaluate/iso")
         raise HTTPException(status_code=500, detail="Error interno al procesar la solicitud.")
