@@ -365,9 +365,6 @@ export default function History() {
                 <table className="runs-table">
                   <thead>
                     <tr>
-                      <th style={{ width: "40px", paddingRight: 0 }}>
-                        <input type="checkbox" className="custom-checkbox" disabled />
-                      </th>
                       <th>Proyecto / URL</th>
                       <th>Fecha y hora <SortIcon /></th>
                       <th>Puntaje global <SortIcon /></th>
@@ -384,9 +381,6 @@ export default function History() {
                       
                       return (
                         <tr key={run.id}>
-                          <td style={{ width: "40px", paddingRight: 0 }}>
-                            <input type="checkbox" className="custom-checkbox" />
-                          </td>
                           <td className="project-name-cell">
                             <strong>{run.projects?.project_name || "Proyecto Principal"}</strong>
                             {(run.source_url || (run.projects?.project_name && !/\.zip$/i.test(run.projects.project_name))) && (
