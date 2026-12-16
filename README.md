@@ -1,6 +1,6 @@
 # FrontMind
 
-Framework agéntico para la **auditoría de calidad de aplicaciones frontend** según la norma
+Sistema multiagente para la **auditoría de calidad de aplicaciones frontend** según la norma
 **ISO/IEC 25010**. A partir de una URL (pública o con inicio de sesión) o de un proyecto en ZIP,
 el sistema descubre las interfaces de la aplicación, las captura en varias resoluciones, genera
 una réplica HTML independiente de cada una, las evalúa y produce un reporte consolidado.

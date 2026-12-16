@@ -76,7 +76,7 @@ export default function Sidebar() {
 
         <div>
           <p className="sidebar-title">FrontMind</p>
-          <p>Framework agéntico</p>
+          <p>Sistema multiagente</p>
         </div>
       </div>
 
