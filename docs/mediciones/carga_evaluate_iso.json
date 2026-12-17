@@ -1,0 +1,17 @@
+{
+  "fecha_utc": "2026-12-14T04:54:26+00:00",
+  "endpoint": "POST /evaluate/iso",
+  "entrada": "página sintética de 200 secciones (33622 bytes)",
+  "peticiones": 60,
+  "respuestas_200": 60,
+  "otros_codigos": [],
+  "latencia_mediana_s": 0.1864,
+  "latencia_p95_s": 0.2696,
+  "latencia_max_s": 0.3191,
+  "peticion_61_codigo": 429,
+  "entorno": {
+    "python": "3.11.9",
+    "sistema": "Windows-10-10.0.26300-SP0"
+  },
+  "nota": "Secuencial, dentro del límite de 60/min. No mide concurrencia."
+}

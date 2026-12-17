@@ -14,6 +14,7 @@ playwright/.auth/
 resultado_*.json
 synthetic_*.json
 data/history.json
+data/emissions.csv
 cli_error_env.txt
 debug_*.png
 *.html
