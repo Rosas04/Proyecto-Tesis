@@ -106,3 +106,9 @@ pytest
 - **Frontend:** sitio estático en Render (`render.yaml`).
 - Los secretos se configuran en el panel de cada servicio; nunca se suben al repositorio
   (ver los archivos `.env.example`).
+
+## Mi rol y decisiones técnicas
+
+- **Mi rol:** diseñé la arquitectura multiagente (captura, réplica HTML y evaluación) y elegí el stack (FastAPI, Playwright, React y Supabase). Dirigí el desarrollo con apoyo de IA.
+- **Decisiones clave:** dividir el sistema en agentes independientes y basar la evaluación en el modelo de métricas de ISO/IEC 25010, documentado en el repositorio.
+- **Alcance:** es un proyecto de tesis en desarrollo. No se han medido resultados sobre aplicaciones reales de terceros en este README.
