@@ -1,5 +1,7 @@
 # FrontMind
 
+> **In English:** FrontMind is a multi-agent system that audits the quality of frontend applications against **ISO/IEC 25010**. Given a URL (public or behind login) or a ZIP project, it discovers the app's screens, captures them at several resolutions, generates an independent HTML replica of each one, evaluates them, and produces a consolidated PDF report. Stack: FastAPI, Playwright, React, Supabase.
+
 Sistema multiagente para la **auditoría de calidad de aplicaciones frontend** según la norma
 **ISO/IEC 25010**. A partir de una URL (pública o con inicio de sesión) o de un proyecto en ZIP,
 el sistema descubre las interfaces de la aplicación, las captura en varias resoluciones, genera
