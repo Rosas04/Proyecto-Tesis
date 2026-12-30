@@ -1,0 +1,28 @@
+         101847751 function calls (101845551 primitive calls) in 91.570 seconds
+
+   Ordered by: cumulative time
+   List reduced from 194 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       50    0.380    0.008   91.570    1.831 C:\Users\Home\Desktop\Proyecto-Tesis\.claude\worktrees\green-engineering-guidelines-analysis-15154c\frontmind-agents\services\iso_service.py:128(evaluate_iso_25010)
+    73100    0.262    0.000   82.522    0.001 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:2723(find_all)
+    73100    2.357    0.000   82.197    0.001 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:1079(_find_all)
+    11450    0.143    0.000   76.080    0.007 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:163(find_all)
+   102000   13.976    0.000   75.860    0.001 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:129(filter)
+    10750    0.049    0.000   64.602    0.006 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:2692(find)
+ 10816650   12.152    0.000   48.311    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:721(match)
+  7228900   16.977    0.000   33.166    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:538(matches_tag)
+ 10817600    4.761    0.000   12.044    0.000 {built-in method builtins.next}
+  1608700    4.164    0.000    9.525    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:616(_attribute_match)
+ 13190800    8.501    0.000    8.669    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:2771(descendants)
+       50    0.012    0.000    7.741    0.155 C:\Users\Home\Desktop\Proyecto-Tesis\.claude\worktrees\green-engineering-guidelines-analysis-15154c\frontmind-agents\services\iso_framework.py:320(compute_metrics)
+       50    0.002    0.000    7.639    0.153 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\__init__.py:209(__init__)
+       50    0.000    0.000    7.634    0.153 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\__init__.py:650(_feed)
+       50    0.001    0.000    7.633    0.153 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\builder\_htmlparser.py:449(feed)
+       50    0.000    0.000    7.632    0.153 C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\html\parser.py:103(feed)
+      100    0.718    0.007    7.632    0.076 C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\html\parser.py:133(goahead)
+    60350    0.731    0.000    4.329    0.000 C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\html\parser.py:300(parse_starttag)
+  1608700    1.820    0.000    4.299    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:627(_match_attribute_value_helper)
+ 19020650    3.963    0.000    3.984    0.000 {built-in method builtins.isinstance}
+
+

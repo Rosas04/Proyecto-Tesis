@@ -1,0 +1,24 @@
+{
+  "fecha_utc": "2026-12-14T04:53:58+00:00",
+  "pagina": "sintetica-200-secciones",
+  "bytes_html": 33622,
+  "evaluaciones": 50,
+  "tiempo_mediano_s": 0.1656,
+  "tiempo_p95_s": 0.1849,
+  "tiempo_total_s": 8.335,
+  "energia": {
+    "duracion_s": 13.01366969999981,
+    "energia_kwh": 4.513178666666799e-05,
+    "emisiones_kgco2eq": 1.075264817333365e-05,
+    "intensidad_red_kgco2eq_kwh": 8.262579596079504e-07,
+    "pais_iso": "PER",
+    "cpu_modelo": "AMD Ryzen 3 3250U with Radeon Graphics",
+    "herramienta": "codecarbon 3.3.3"
+  },
+  "entorno": {
+    "python": "3.11.9",
+    "sistema": "Windows-10-10.0.26300-SP0",
+    "procesador": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+    "cpus": 4
+  }
+}

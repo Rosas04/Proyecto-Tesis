@@ -352,6 +352,8 @@ def evaluate_iso_25010(html: str, runtime_metrics: dict | None = None, character
     inputs = soup.find_all(["input", "textarea", "select"])
     inputs_without_label = []
     inputs_without_validation = []
+    # Una sola pasada sobre el DOM: buscar el label de cada input recorría el árbol completo (O(n²)).
+    label_for_ids = {lab.get("for") for lab in soup.find_all("label") if lab.get("for")}
 
     for input_tag in inputs:
         if input_tag.name == "input" and input_tag.get("type") in [
@@ -365,7 +367,7 @@ def evaluate_iso_25010(html: str, runtime_metrics: dict | None = None, character
         input_id = input_tag.get("id")
         has_label = False
 
-        if input_id and soup.find("label", attrs={"for": input_id}):
+        if input_id and input_id in label_for_ids:
             has_label = True
         elif input_tag.find_parent("label"):
             has_label = True

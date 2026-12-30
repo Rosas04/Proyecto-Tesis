@@ -1,0 +1,28 @@
+         31845501 function calls (31843301 primitive calls) in 31.756 seconds
+
+   Ordered by: cumulative time
+   List reduced from 195 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       50    0.291    0.006   31.756    0.635 C:\Users\Home\Desktop\Proyecto-Tesis\.claude\worktrees\green-engineering-guidelines-analysis-15154c\frontmind-agents\services\iso_service.py:128(evaluate_iso_25010)
+    63150    0.209    0.000   23.388    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:2723(find_all)
+    63150    2.247    0.000   23.112    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:1079(_find_all)
+     1450    0.089    0.000   17.222    0.012 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:163(find_all)
+    82000    2.366    0.000   17.099    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:129(filter)
+  1721650    2.010    0.000   12.445    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:721(match)
+  1148900    3.831    0.000    9.931    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:538(matches_tag)
+       50    0.012    0.000    8.279    0.166 C:\Users\Home\Desktop\Proyecto-Tesis\.claude\worktrees\green-engineering-guidelines-analysis-15154c\frontmind-agents\services\iso_framework.py:320(compute_metrics)
+       50    0.002    0.000    7.114    0.142 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\__init__.py:209(__init__)
+       50    0.000    0.000    7.108    0.142 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\__init__.py:650(_feed)
+       50    0.000    0.000    7.108    0.142 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\builder\_htmlparser.py:449(feed)
+       50    0.000    0.000    7.107    0.142 C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\html\parser.py:103(feed)
+      100    0.669    0.007    7.106    0.071 C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\html\parser.py:133(goahead)
+      750    0.003    0.000    4.550    0.006 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:2692(find)
+    60350    0.732    0.000    4.075    0.000 C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\html\parser.py:300(parse_starttag)
+   603700    1.515    0.000    3.395    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\filter.py:616(_attribute_match)
+  4176300    2.767    0.000    2.836    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\element.py:2771(descendants)
+    60350    0.410    0.000    2.652    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\builder\_htmlparser.py:142(handle_starttag)
+  1722600    0.776    0.000    2.027    0.000 {built-in method builtins.next}
+    60350    0.418    0.000    1.874    0.000 C:\Users\Home\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\bs4\__init__.py:987(handle_starttag)
+
+
