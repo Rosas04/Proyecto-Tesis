@@ -1,6 +1,6 @@
 # FrontMind
 
-> **In English:** FrontMind is a multi-agent system that audits the quality of frontend applications against **ISO/IEC 25010**. Given a URL (public or behind login) or a ZIP project, it discovers the app's screens, captures them at several resolutions, generates an independent HTML replica of each one, evaluates them, and produces a consolidated PDF report. Stack: FastAPI, Playwright, React, Supabase.
+> **In English:** FrontMind is a multi-agent system that audits the quality of frontend applications against **ISO/IEC 25010**. Given a URL (public or behind login) or a ZIP project, it discovers the app's screens, captures them at several resolutions, generates an independent HTML replica of each one, evaluates them, and produces a consolidated PDF report. Stack: FastAPI, React, Supabase.
 
 Sistema multiagente para la **auditoría de calidad de aplicaciones frontend** según la norma
 **ISO/IEC 25010**. A partir de una URL (pública o con inicio de sesión) o de un proyecto en ZIP,
@@ -109,6 +109,6 @@ pytest
 
 ## Mi rol y decisiones técnicas
 
-- **Mi rol:** diseñé la arquitectura multiagente (captura, réplica HTML y evaluación) y elegí el stack (FastAPI, Playwright, React y Supabase). Dirigí el desarrollo con apoyo de IA.
+- **Mi rol:** diseñé la arquitectura multiagente (captura, réplica HTML y evaluación) y elegí el stack (FastAPI, React y Supabase). Dirigí el desarrollo con apoyo de IA.
 - **Decisiones clave:** dividir el sistema en agentes independientes y basar la evaluación en el modelo de métricas de ISO/IEC 25010, documentado en el repositorio.
 - **Alcance:** es un proyecto de tesis en desarrollo. No se han medido resultados sobre aplicaciones reales de terceros en este README.
